@@ -109,7 +109,7 @@ Si eres dirigente, líder o padre/madre y quieres ejercer derechos de acceso, re
 - Todas las comunicaciones entre la app y el servidor usan HTTPS (TLS 1.2+).
 - El backend está alojado en Microsoft Azure con protecciones estándar.
 - Las credenciales del servicio (Service Account, API keys) están almacenadas como secretos en Azure App Settings, nunca en el código fuente.
-- El código fuente de la app es **open source** y auditable: [github.com/angelheart/ScoutCode](https://github.com/angelheart/ScoutCode) *(actualizar a la URL real cuando publiques el repo)*.
+- El código fuente de la app es **open source** y auditable en [github.com/AngelHernand/ScoutCode](https://github.com/AngelHernand/ScoutCode).
 
 ---
 
